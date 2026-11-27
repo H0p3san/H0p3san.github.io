@@ -3,277 +3,201 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>El Hope-san</title>
-  <meta name="description" content="El bazar de mods de El Hope-san: ModaMod y lo que viene. Pasá sin compromiso.">
+  <title>El Hope-san | Bazar de mods de Minecraft</title>
+  <meta name="description" content="El bazar de mods de El Hope-san para Minecraft Java. Descargá ModaMod y conocé Festiva, GachaHope, CARAS, MOBON y Event King.">
+  <meta property="og:title" content="El Hope-san | Bazar de mods de Minecraft">
+  <meta property="og:description" content="Vestí a tu personaje, prepará una fiesta o armá el próximo minijuego de tu servidor.">
+  <meta property="og:image" content="https://h0p3san.github.io/img/modamod-outfits.webp">
+  <meta name="theme-color" content="#183a2c">
   <link rel="icon" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Rubik:wght@400;600;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&amp;family=Silkscreen:wght@400;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <!-- La cinta de arriba: el pregón del bazar. -->
-  <div class="pregon" aria-label="Se abrió el bazar">
-    <div class="pregon__cinta">
-      <span data-i18n="t0">✦ Se abrió el bazar</span><span data-i18n="t1">Pasá sin compromiso</span><span data-i18n="t2">Salí con un mod</span>
-      <span data-i18n="t0">✦ Se abrió el bazar</span><span data-i18n="t1">Pasá sin compromiso</span><span data-i18n="t2">Salí con un mod</span>
-    </div>
-  </div>
-
-  <header class="cabecera">
-    <a class="cabecera__logo" href="#inicio"><img src="img/logo-hope-san.webp" alt="El Hope-san"></a>
-    <nav class="cabecera__menu" aria-label="Secciones">
-      <a class="boton boton--negro" href="#mods">Mods</a>
-      <a class="boton boton--crema" href="#votar" data-i18n="t3">Votá</a>
-      <a class="boton boton--discord" href="https://discord.gg/U3gHMNCzrk">Discord</a>
-      <button class="boton boton--radio" type="button" aria-pressed="false">
-        <img class="boton--radio__aparato" src="img/radio.webp" alt="">
+  <a data-i18n="saltar" href="#inicio" class="saltar">Saltar al contenido</a>
+  <header class="cabecera ancho">
+    <a class="marca" href="#inicio"><img src="img/logo-hope-san.webp" alt="El Hope-san"></a>
+    <nav class="menu" aria-label="Navegación principal" data-label-en="Main navigation">
+      <a href="#mods">Mods</a>
+      <a data-i18n="menu-votos" href="#votar" class="">Votá</a>
+      <a href="https://discord.gg/U3gHMNCzrk">Discord</a>
+      <button class="boton--radio" type="button" aria-pressed="false">
+        <img src="img/radio.webp" alt="">
         <span class="boton--radio__texto">Radio del bazar</span>
       </button>
-      <button class="boton boton--idioma" type="button" lang="en">EN</button>
+      <button class="boton--idioma" type="button" lang="en">EN</button>
     </nav>
     <audio id="radio" preload="none"></audio>
-    <p class="nota nota--atendido" data-i18n="t5">Atendido por su propio oso* 👑</p>
   </header>
-
-  <main id="inicio">
-    <section class="portada">
+  <main id="inicio" tabindex="-1">
+    <section class="portada ancho" aria-labelledby="titulo">
       <div class="portada__texto">
-        <h1 class="titular" data-i18n="t6">Entraste por un mod.<br>Te quedaste por el <span class="subrayado">lore</span>.</h1>
-        <div class="portada__acciones">
-          <a class="boton boton--grande" href="#mods" data-i18n="t7">Ver el inventario →</a>
-          <a class="enlace-discord" href="https://discord.gg/U3gHMNCzrk" data-i18n="t8">Preguntar algo en Discord</a>
+        <p data-i18n="plataforma" class="plataforma">Minecraft Java / Fabric</p>
+        <h1 data-i18n="titulo" id="titulo">El bazar<br>de mods</h1>
+        <p data-i18n="bajada" class="portada__bajada">Ropa para tu personaje, fiestas para tu mundo y eventos para jugar en servidor.</p>
+        <div class="acciones">
+          <a data-i18n="descarga" href="https://www.curseforge.com/minecraft/mc-mods/modamod" class="boton boton--lima">Descargar ModaMod</a>
+          <a data-i18n="explorar" href="#mods" class="boton boton--borde">Explorar mods</a>
         </div>
-        <p class="nota nota--maquina" data-i18n="t9">Funciona en mi máquina ☺</p>
       </div>
-      <figure class="portada__oso">
-        <div class="sello sello--rojo" aria-hidden="true"><span data-i18n="t10">No vendemos humo*</span></div>
-        <p class="nota nota--aclaracion" data-i18n="t11">*a veces partículas</p>
-        <img src="img/oso-vendedor.webp" alt="El Hope-san, un oso con corona, atendiendo su puesto de mods">
+      <figure class="portada__foto">
+        <img src="img/modamod-outfits.webp" alt="Tres maniquíes con outfits de ModaMod" data-alt-en="Three mannequins wearing ModaMod outfits" fetchpriority="high" decoding="async">
+        <figcaption data-i18n="pie-foto">ModaMod en Minecraft</figcaption>
       </figure>
+      <img class="portada__oso" src="img/oso-icono.webp" alt="">
     </section>
 
-    <div class="franja" aria-hidden="true"></div>
-
-    <section class="seccion" id="mods">
-      <h2 class="cartel" data-i18n="t12">Recién salido del horno ♨</h2>
-
-      <article class="vitrina">
-        <div class="vitrina__galeria">
-          <img class="vitrina__foto vitrina__foto--grande" src="img/modamod-outfits.webp" alt="Tres maniquíes con outfits de ModaMod: vichy, escocés con capa y leopardo con capelet">
-          <img class="vitrina__foto" src="img/modamod-modeladora.webp" alt="La Mesa de Modelado de ModaMod abierta">
-          <img class="vitrina__foto" style="object-position: center 85%" src="img/modamod-maquinas.webp" alt="La Mesa de Modelado, la Estación de Tintes y la Sublimadora">
-        </div>
-
-        <div class="vitrina__texto">
-          <p class="etiqueta etiqueta--vitrina" data-i18n="t13">En la vitrina</p>
-          <h3 class="vitrina__titulo">ModaMod</h3>
-          <p class="vitrina__bajada" data-i18n="t14">Ropa para Minecraft que se viste sobre el cuerpo, en capas. La cortás, la teñís, le estampás fotos y le pegás moños.</p>
-          <ul class="vitrina__lista">
-            <li data-i18n="t15">Remeras, buzos, polleras, capas, sombreros, borcegos y más.</li>
-            <li data-i18n="t16">Siete máquinas: Modeladora, Tintes, Sublimadora, Estilista, Telar, Guardarropas y Maniquí.</li>
-            <li data-i18n="t17">Patrones, animal print, fotos y apliques 3D.</li>
-            <li>Minecraft 1.21.1 · Fabric · Alpha.</li>
-          </ul>
-          <p class="precio" data-i18n="t18"><span>Precio:</span> gratis <small>(en serio)</small></p>
-
-        </div>
-        <!-- Dos cajas parejas: dónde bajarlo y cómo apoyar (2026-10-29, "reveamos los botones abajo de modamod"). -->
-        <div class="vitrina__pie">
-          <div class="caja">
-            <p class="caja__cartel" data-i18n="p0">📦 Llevátelo</p>
-            <div class="caja__contenido">
-              <span class="boton boton--apagado" data-i18n="p1">Modrinth · en revisión</span>
-              <a class="boton boton--curseforge" href="https://www.curseforge.com/minecraft/mc-mods/modamod">CurseForge</a>
-              <a class="boton boton--negro" href="https://github.com/H0p3san/modamod">GitHub</a>
-            </div>
-            <p class="caja__nota" data-i18n="p3">¿Dudas? Preguntá en <a href="https://discord.gg/U3gHMNCzrk">Discord</a>.</p>
+    <section class="seccion ancho" id="mods" aria-labelledby="catalogo">
+      <div class="seccion__cabecera">
+        <h2 data-i18n="catalogo" id="catalogo">Mods del bazar</h2>
+        <p class="version">Minecraft Java 1.21.1 / Fabric</p>
+      </div>
+      <article class="destacado" id="modamod">
+        <div class="destacado__texto">
+          <p data-i18n="moda-estado" class="estado estado--disponible">Alpha disponible</p>
+          <h3>ModaMod</h3>
+          <p data-i18n="moda-gancho" class="tarjeta__gancho">Estampá tu propia imagen y ponete la remera.</p>
+          <p data-i18n="moda-detalle">Elegí el corte, teñí la tela y pasala por la sublimadora. Combiná prendas en capas y guardá el outfit entero.</p>
+          <div class="acciones">
+            <a data-i18n="curseforge" href="https://www.curseforge.com/minecraft/mc-mods/modamod" class="boton boton--verde">Descargar en CurseForge</a>
+            <a href="https://github.com/H0p3san/modamod">GitHub</a>
           </div>
-          <div class="caja">
-            <p class="caja__cartel" data-i18n="d0">💸 Doname</p>
-            <div class="caja__contenido">
-              <a class="billete" href="https://www.paypal.com/donate/?hosted_button_id=AJQNCU4YH4DFJ">
-                <img src="img/billete-dolares.webp" alt="">
-                <span data-i18n="d1">Dólares · PayPal</span>
-              </a>
-              <a class="billete" href="https://cafecito.app/elhopesan">
-                <img src="img/billete-pesos.webp" alt="">
-                <span data-i18n="d2">Pesos · Cafecito</span>
-              </a>
-            </div>
-            <p class="caja__nota" data-i18n="p4">Ayuda a pagar la IA y a sumar artistas.</p>
-          </div>
+          <details>
+            <summary data-i18n="requisitos">Requisitos</summary>
+            <p data-i18n="req-detalle">Fabric API, Trinkets y GeckoLib. Para multijugador, instalalo tanto en el cliente como en el servidor.</p>
+          </details>
+        </div>
+        <div class="destacado__fotos">
+          <img src="img/modamod-modeladora.webp" alt="Mesa de Modelado con una prenda en la vista previa" data-alt-en="Modeling Table with a garment preview" loading="lazy" decoding="async">
+          <img src="img/modamod-maquinas.webp" alt="Máquinas de modelado, teñido y estampado de ModaMod" data-alt-en="ModaMod cutting, dyeing, and printing stations" loading="lazy" decoding="async">
         </div>
       </article>
+      <div class="seccion__cabecera seccion__cabecera--desarrollo" id="votar">
+        <h2 data-i18n="desarrollo">En desarrollo</h2>
+        <p data-i18n="pregunta">¿Cuál querés probar?</p>
+      </div>
+      <div class="grilla"><article class="producto tarjeta" id="festiva" data-clave="festiva">
+      <div class="tarjeta__imagen tarjeta__imagen--regalos"><img src="img/festiva-regalos.webp" alt="Árbol decorado y regalos sobre una alfombra en la nieve" data-alt-en="A decorated tree and presents on a rug in the snow" loading="lazy" decoding="async"></div>
+      <div class="tarjeta__cuerpo">
+        <p data-i18n="estado-festiva" class="estado">Alpha en pruebas</p>
+        <h3>Festiva</h3>
+        <p data-i18n="gancho-festiva" class="tarjeta__gancho">Mandale un regalo a alguien de tu mundo.</p>
+        <p data-i18n="detalle-festiva" class="tarjeta__detalle">Elegí a quién va el paquete y dejáselo en su Alfombra de Regalos. Armá la escena con un árbol modular y guirnaldas, o prepará una boda o una fiesta.</p>
+        <div class="voto">
+      <button data-i18n="votar-festiva" type="button" class="boton--votar">Me interesa</button>
+      <p class="contador" aria-live="polite"></p>
+    </div>
+      </div>
+    </article><article class="producto tarjeta" id="gachahope" data-clave="gachahope">
+      <div class="tarjeta__imagen tarjeta__imagen--capsulas"><img src="img/gachahope-maquinas.webp" alt="Dos máquinas de cápsulas de GachaHope en Minecraft" data-alt-en="Two GachaHope capsule machines in Minecraft" loading="lazy" decoding="async"></div>
+      <div class="tarjeta__cuerpo">
+        <p data-i18n="estado-gachahope" class="estado">En desarrollo</p>
+        <h3>GachaHope</h3>
+        <p data-i18n="gancho-gachahope" class="tarjeta__gancho">Girás la perilla y el premio sale de la máquina.</p>
+        <p data-i18n="detalle-gachahope" class="tarjeta__detalle">Cargá premios por rareza, fijá el precio en fichas u otros ítems y reponé el stock de tu tienda. Podés personalizar la carcasa y el panel.</p>
+        <div class="voto">
+      <button data-i18n="votar-gachahope" type="button" class="boton--votar">Me interesa</button>
+      <p class="contador" aria-live="polite"></p>
+    </div>
+      </div>
+    </article><article class="producto tarjeta" id="faces" data-clave="faces">
+      <div class="tarjeta__imagen tarjeta__imagen--caras"><img src="img/mod-faces.webp" alt="Ilustración del oso con una cabeza de monitor y emotes" data-alt-en="Illustration of the bear with a monitor head and emotes" loading="lazy" decoding="async"></div>
+      <div class="tarjeta__cuerpo">
+        <p data-i18n="estado-faces" class="estado">Beta en pruebas</p>
+        <h3>CARAS</h3>
+        <p data-i18n="gancho-faces" class="tarjeta__gancho">Dibujá una expresión y activala en tu personaje.</p>
+        <p data-i18n="detalle-faces" class="tarjeta__detalle">Editá ojos y bocas en el juego, animalos y guardá el gesto en tu rueda de emotes. También podés importar un PNG o GIF y crear carteles animados.</p>
+        <div class="voto">
+      <button data-i18n="votar-faces" type="button" class="boton--votar">Me interesa</button>
+      <p class="contador" aria-live="polite"></p>
+    </div>
+      </div>
+    </article><article class="producto tarjeta" id="mobon" data-clave="mobon">
+      <div class="tarjeta__imagen tarjeta__imagen--mobs"><img src="img/mod-mobon.webp" alt="Ilustración del oso en un laboratorio con criaturas de Minecraft" data-alt-en="Illustration of the bear in a lab with Minecraft mobs" loading="lazy" decoding="async"></div>
+      <div class="tarjeta__cuerpo">
+        <p data-i18n="estado-mobon" class="estado">En desarrollo</p>
+        <h3>MOBON</h3>
+        <p data-i18n="gancho-mobon" class="tarjeta__gancho">Convertite en un mob y probá su habilidad.</p>
+        <p data-i18n="detalle-mobon" class="tarjeta__detalle">Tomá una muestra, pasá por el laboratorio y probá la forma de araña para trepar paredes. El diario guarda tus hallazgos.</p>
+        <div class="voto">
+      <button data-i18n="votar-mobon" type="button" class="boton--votar">Me interesa</button>
+      <p class="contador" aria-live="polite"></p>
+    </div>
+      </div>
+    </article><article class="producto tarjeta" id="event-king" data-clave="event-king">
+      <div class="tarjeta__imagen tarjeta__imagen--eventos"><img src="img/mod-event-king.webp" alt="Ilustración del oso dirigiendo un evento en el escenario" data-alt-en="Illustration of the bear running a show on stage" loading="lazy" decoding="async"></div>
+      <div class="tarjeta__cuerpo">
+        <p data-i18n="estado-event-king" class="estado">En desarrollo</p>
+        <h3>Event King</h3>
+        <p data-i18n="gancho-event-king" class="tarjeta__gancho">De la inscripción al minijuego, en tu servidor.</p>
+        <p data-i18n="detalle-event-king" class="tarjeta__detalle">Los jugadores se anotan desde la cartelera. Desde el panel podés preparar equipos, kits, arenas y secuencias, y poner en marcha el evento.</p>
+        <div class="voto">
+      <button data-i18n="votar-event-king" type="button" class="boton--votar">Me interesa</button>
+      <p class="contador" aria-live="polite"></p>
+    </div>
+      </div>
+    </article></div>
+      <section class="ideas" aria-labelledby="titulo-ideas">
+        <h2 data-i18n="ideas" id="titulo-ideas">Ideas del taller</h2>
+        <div class="ideas__grilla"><article class="producto idea" data-clave="titulos">
+      <img src="img/mod-titulos.webp" alt="" loading="lazy" decoding="async">
+      <h3>Títulos</h3>
+      <p data-i18n="idea-titulos" class="idea__descripcion">Reconocimientos para lucir en el servidor.</p>
+      <div class="voto">
+      <button data-i18n="votar-titulos" type="button" class="boton--votar">Me interesa</button>
+      <p class="contador" aria-live="polite"></p>
+    </div>
+    </article><article class="producto idea" data-clave="mate-delight">
+      <img src="img/mod-mate-delight.webp" alt="" loading="lazy" decoding="async">
+      <h3>Mate Delight</h3>
+      <p data-i18n="idea-mate-delight" class="idea__descripcion">Prepará y compartí mate en Minecraft.</p>
+      <div class="voto">
+      <button data-i18n="votar-mate-delight" type="button" class="boton--votar">Me interesa</button>
+      <p class="contador" aria-live="polite"></p>
+    </div>
+    </article><article class="producto idea" data-clave="miradas">
+      <img src="img/mod-miradas.webp" alt="" loading="lazy" decoding="async">
+      <h3>Hay miradas que matan</h3>
+      <p data-i18n="idea-miradas" class="idea__descripcion">Auras que se activan con la mirada.</p>
+      <div class="voto">
+      <button data-i18n="votar-miradas" type="button" class="boton--votar">Me interesa</button>
+      <p class="contador" aria-live="polite"></p>
+    </div>
+    </article><article class="producto idea" data-clave="terraformer">
+      <img src="img/mod-terraformer.webp" alt="" loading="lazy" decoding="async">
+      <h3>Terraformer</h3>
+      <p data-i18n="idea-terraformer" class="idea__descripcion">Estudiá un bioma y reproducilo en otro lugar.</p>
+      <div class="voto">
+      <button data-i18n="votar-terraformer" type="button" class="boton--votar">Me interesa</button>
+      <p class="contador" aria-live="polite"></p>
+    </div>
+    </article></div>
+      </section>
     </section>
 
-    <div class="franja" aria-hidden="true"></div>
-
-    <section class="seccion" id="votar">
-      <h2 class="cartel" data-i18n="t23">Próximamente en el bazar 📦</h2>
-      <p class="seccion__bajada" data-i18n="t24">Mercadería en camino. Algunos ya están en el depósito, otros siguen en el contenedor y uno no tiene papeles. Votá cuál querés que desembarque primero.</p>
-      <p class="nota nota--auditados" data-i18n="t25">Votos auditados por nadie ☺</p>
-      <p class="seccion__leyenda" data-i18n="t26">🚚 La demora del envío es el esfuerzo: más demora, más laburo*. 🏷️ La etiqueta dice dónde está la mercadería.</p>
-      <p class="seccion__nota" data-i18n="t27">*no es una fecha real, eh</p>
-      <div class="productos">
-        <article class="producto" data-clave="faces">
-          <img class="producto__foto" src="img/mod-faces.webp" alt="" onerror="this.remove()">
-          <p class="etiqueta etiqueta--vitrina" data-i18n="t13">En la vitrina</p>
-          <h3 class="producto__nombre">Faces</h3>
-          <p class="envio"><strong data-i18n="t33">Precio: gratis</strong> · 🚚 <span data-i18n="t34">Demora: Llega mañana</span></p>
-          <p class="producto__bajada" data-i18n="t42">Un editor de caras animadas para tu personaje.</p>
-          <ul class="producto__lista">
-            <li data-i18n="t43">Armás tu cara por capas: forma, fondo, ojos y boca, con ojos que se ajustan en forma y expresión.</li>
-            <li data-i18n="t44">Guardás hasta nueve expresiones y las cambiás al toque con una rueda (F9); la boca y los ojos se animan.</li>
-            <li data-i18n="t45">La cara se ve sobre distintos soportes: pantalla CRT, LED, LCD, holograma, una caja de cartón o una bolsa, con efectos de estática e interferencia.</li>
-          </ul>
-          <p class="producto__remate" data-i18n="t46">Ya casi está en la vitrina.</p>
-          <div class="producto__voto">
-            <button class="boton boton--votar" type="button" data-i18n="t41">👍 Lo quiero</button>
-            <p class="contador" aria-live="polite"><strong>…</strong> lo quieren</p>
-          </div>
-        </article>
-        <article class="producto" data-clave="titulos">
-          <img class="producto__foto" src="img/mod-titulos.webp" alt="" onerror="this.remove()">
-          <p class="etiqueta etiqueta--nuevo" data-i18n="t28">Recién llegado</p>
-          <h3 class="producto__nombre" data-i18n="t47">Títulos</h3>
-          <p class="envio"><strong data-i18n="t33">Precio: gratis</strong> · 🚚 <span data-i18n="t35">Demora: 3 a 5 días hábiles</span></p>
-          <p class="producto__bajada" data-i18n="t48">Títulos y reconocimientos para lucir en el server.</p>
-          <ul class="producto__lista">
-            <li data-i18n="t49">Ganás títulos por logros o porque alguien te los entrega.</li>
-            <li data-i18n="t50">Se muestran al lado de tu nombre.</li>
-            <li data-i18n="t51">Reconocen tu talento único y te dan un buff que va con él.</li>
-          </ul>
-          <p class="producto__remate" data-i18n="t52">Para que todos sepan quién ganó.</p>
-          <div class="producto__voto">
-            <button class="boton boton--votar" type="button" data-i18n="t41">👍 Lo quiero</button>
-            <p class="contador" aria-live="polite"><strong>…</strong> lo quieren</p>
-          </div>
-        </article>
-        <article class="producto" data-clave="mate-delight">
-          <img class="producto__foto" src="img/mod-mate-delight.webp" alt="" onerror="this.remove()">
-          <p class="etiqueta etiqueta--nuevo" data-i18n="t28">Recién llegado</p>
-          <h3 class="producto__nombre">Mate Delight</h3>
-          <p class="envio"><strong data-i18n="t33">Precio: gratis</strong> · 🚚 <span data-i18n="t36">Demora: Envío estándar</span></p>
-          <p class="producto__bajada" data-i18n="t53">El mate, con toda su ceremonia, dentro de Minecraft.</p>
-          <ul class="producto__lista">
-            <li data-i18n="t54">Cultivás la yerba y armás el mate, la bombilla y el termo.</li>
-            <li data-i18n="t55">Lo cebás de a poco: ponés la yerba, agregás agua y vas tomando cebada por cebada hasta que se lava.</li>
-            <li data-i18n="t56">Distintas variedades de mate, con sus efectos al tomarlo.</li>
-          </ul>
-          <p class="producto__remate" data-i18n="t57">Pensado para llevarse bien con Farmer&#x27;s Delight.</p>
-          <div class="producto__voto">
-            <button class="boton boton--votar" type="button" data-i18n="t41">👍 Lo quiero</button>
-            <p class="contador" aria-live="polite"><strong>…</strong> lo quieren</p>
-          </div>
-        </article>
-        <article class="producto" data-clave="miradas">
-          <img class="producto__foto" src="img/mod-miradas.webp" alt="" onerror="this.remove()">
-          <p class="etiqueta etiqueta--sinpapeles" data-i18n="t29">Sin papeles</p>
-          <h3 class="producto__nombre" data-i18n="t58">Hay miradas que matan</h3>
-          <p class="envio"><strong data-i18n="t33">Precio: gratis</strong> · 🚚 <span data-i18n="t37">Demora: Envío estándar, si pasa la aduana</span></p>
-          <p class="producto__bajada" data-i18n="t59">Auras que se activan con la mirada: las podés tener vos o te las puede tirar un mob.</p>
-          <ul class="producto__lista">
-            <li data-i18n="t60">Si mirás fijo a un bicho, le aplicás un aura: de daño, para lastimarlo, o de buffeo, para curarte o potenciarte.</li>
-            <li data-i18n="t61">Algunos mobs también tienen su mirada: si te miran, te afectan a vos, así que conviene no cruzarles la vista.</li>
-            <li data-i18n="t62">Por ejemplo, una mirada de Medusa que va volviendo piedra a quien mira, sea un bicho o un jugador.</li>
-          </ul>
-          <p class="producto__remate" data-i18n="t63">Como Medusa, pero con más ética.</p>
-          <div class="producto__voto">
-            <button class="boton boton--votar" type="button" data-i18n="t41">👍 Lo quiero</button>
-            <p class="contador" aria-live="polite"><strong>…</strong> lo quieren</p>
-          </div>
-        </article>
-        <article class="producto" data-clave="terraformer">
-          <img class="producto__foto" src="img/mod-terraformer.webp" alt="" onerror="this.remove()">
-          <p class="etiqueta etiqueta--deposito" data-i18n="t30">En el depósito</p>
-          <h3 class="producto__nombre">Terraformer</h3>
-          <p class="envio"><strong data-i18n="t33">Precio: gratis</strong> · 🚚 <span data-i18n="t38">Demora: Envío lento</span></p>
-          <p class="producto__bajada" data-i18n="t64">Herramientas para estudiar un bioma y reproducirlo en otro lado.</p>
-          <ul class="producto__lista">
-            <li data-i18n="t65">Un analizador que escanea una zona y reconoce su terreno, su vegetación y su clima.</li>
-            <li data-i18n="t66">Guardás eso como un patrón.</li>
-            <li data-i18n="t67">Un terraformador que aplica el patrón a otro terreno, lento y caro, para que no reemplace construir a mano.</li>
-          </ul>
-          <p class="producto__remate" data-i18n="t68">Para cambiar el paisaje sin pala.</p>
-          <div class="producto__voto">
-            <button class="boton boton--votar" type="button" data-i18n="t41">👍 Lo quiero</button>
-            <p class="contador" aria-live="polite"><strong>…</strong> lo quieren</p>
-          </div>
-        </article>
-        <article class="producto" data-clave="event-king">
-          <img class="producto__foto" src="img/mod-event-king.webp" alt="" onerror="this.remove()">
-          <p class="etiqueta etiqueta--contenedor" data-i18n="t31">Viene en el contenedor</p>
-          <h3 class="producto__nombre">Event King</h3>
-          <p class="envio"><strong data-i18n="t33">Precio: gratis</strong> · 🚚 <span data-i18n="t39">Demora: Por barco</span></p>
-          <p class="producto__bajada" data-i18n="t69">Una consola para organizar y dirigir eventos en vivo en tu server.</p>
-          <ul class="producto__lista">
-            <li data-i18n="t70">Armás arenas que se guardan y se restauran solas al terminar, y los jugadores se anotan con /participo.</li>
-            <li data-i18n="t71">Secuencias de acciones (teletransportes, comandos, apariciones y cambios de escenario) que se disparan en orden o cuando se cumple una condición. Más adelante se suman la música, las luces y los efectos.</li>
-            <li data-i18n="t72">Durante el evento manejás todo desde una botonera rápida: congelar jugadores, invocar, cambiar el clima y elegir ganadores.</li>
-          </ul>
-          <p class="producto__remate" data-i18n="t73">Antes se llamaba Stage Manager.</p>
-          <div class="producto__voto">
-            <button class="boton boton--votar" type="button" data-i18n="t41">👍 Lo quiero</button>
-            <p class="contador" aria-live="polite"><strong>…</strong> lo quieren</p>
-          </div>
-        </article>
-        <article class="producto" data-clave="mobon">
-          <img class="producto__foto" src="img/mod-mobon.webp" alt="" onerror="this.remove()">
-          <p class="etiqueta etiqueta--contenedor" data-i18n="t32">Viene en el contenedor, de a partes</p>
-          <h3 class="producto__nombre">MOB-ON</h3>
-          <p class="envio"><strong data-i18n="t33">Precio: gratis</strong> · 🚚 <span data-i18n="t40">Demora: Por barco, en cuatro contenedores</span></p>
-          <p class="producto__bajada" data-i18n="t74">Biología experimental: extraé ADN de los mobs y convertite en ellos.</p>
-          <ul class="producto__lista">
-            <li data-i18n="t75">Les sacás muestras con una jeringa, las analizás y te transformás en el bicho, con su tamaño, su forma de moverse y sus habilidades.</li>
-            <li data-i18n="t76">Llega en cuatro etapas: transformarte; enfermedades y contagios, como el Virus Z; cría selectiva y clones; y quimeras que mezclan especies.</li>
-            <li data-i18n="t77">Además trae Mimics, bichos que se disfrazan de objetos y te cazan.</li>
-          </ul>
-          <p class="producto__remate" data-i18n="t78">Pedilo con tiempo.</p>
-          <div class="producto__voto">
-            <button class="boton boton--votar" type="button" data-i18n="t41">👍 Lo quiero</button>
-            <p class="contador" aria-live="polite"><strong>…</strong> lo quieren</p>
-          </div>
-        </article>
+    <section class="comunidad ancho" aria-labelledby="titulo-comunidad">
+      <img src="img/oso-vendedor.webp" alt="" loading="lazy" decoding="async">
+      <div>
+        <h2 data-i18n="comunidad" id="titulo-comunidad">Charlá en el bazar</h2>
+        <p data-i18n="invitacion">Vení a proponer un mod, compartir tu outfit o consultar por las pruebas.</p>
+        <a data-i18n="discord" href="https://discord.gg/U3gHMNCzrk" class="boton boton--lima">Sumate a Discord</a>
       </div>
-      <div class="seccion__pie">
-        <p data-i18n="t79">¿Tenés una idea mejor? Traela al Discord. El criterio lo vemos después.</p>
-        <a class="boton boton--discord" href="https://discord.gg/U3gHMNCzrk" data-i18n="t80">Proponer un mod en Discord</a>
-      </div>
-    </section>
-
-    <div class="franja" aria-hidden="true"></div>
-
-    <section class="seccion" id="gracias">
-      <h2 class="cartel" data-i18n="t81">Gracias, proveedores 💛</h2>
-      <div class="gracias">
-        <div class="gracias__tarjeta">
-          <p class="gracias__quienes" data-i18n="t82">Roger y Sosbaldo</p>
-          <p data-i18n="t83">Bancaron a la IA: pagaron parte de la que se usó para hacer ModaMod.</p>
-        </div>
-        <div class="gracias__tarjeta">
-          <p class="gracias__quienes" data-i18n="t84"><a href="https://www.twitch.tv/rozsier">Rozsier</a> y Galvhiar</p>
-          <p data-i18n="t85">Le dieron lugar al humano: me abrieron su servidor para experimentar.</p>
-        </div>
-      </div>
-      <p class="nota nota--gracias" data-i18n="t86">¡Gracias por hacerlo posible!</p>
     </section>
   </main>
-
-  <div class="franja" aria-hidden="true"></div>
-  <footer class="pie">
-    <div class="pie__remate">
-      <img class="pie__oso" src="img/oso-icono.webp" alt="">
-      <p data-i18n="t87">No sé qué estoy haciendo, pero mirá qué <span class="subrayado">lindo</span>.</p>
-      <a class="enlace-discord enlace-discord--claro" href="https://discord.gg/U3gHMNCzrk" data-i18n="t88">Sumate al quilombo →</a>
+  <footer class="pie ancho">
+    <div>
+      <h2 data-i18n="creditos">Gracias por bancar el taller</h2>
+      <p data-i18n="agradecimientos">Roger y Sosbaldo dieron una mano con el costo de la IA. Rozsier y Galvhiar abrieron su servidor para probar ModaMod.</p>
+      <p data-i18n="autoria">Diseño de El Hope-san con ayuda de IA en código y arte. Música de la radio hecha con Suno. ModaMod es MIT.</p>
     </div>
-    <nav class="pie__enlaces" aria-label="Enlaces">
+    <nav aria-label="Comunidad y apoyo" data-label-en="Community and support">
       <a href="https://github.com/H0p3san">GitHub</a>
       <a href="https://discord.gg/U3gHMNCzrk">Discord</a>
       <a href="https://cafecito.app/elhopesan">Cafecito</a>
       <a href="https://www.paypal.com/donate/?hosted_button_id=AJQNCU4YH4DFJ">PayPal</a>
     </nav>
-    <p class="pie__creditos" data-i18n="t89">Diseñado por un humano, hecho con IA y atendido por su propio oso. Música de la radio: hecha con Suno. © 2026 H0p3san · ModaMod es MIT.</p>
   </footer>
   <script src="js/idioma.js" defer></script>
   <script src="js/votos.js" defer></script>
