@@ -6,6 +6,7 @@ const TEMAS = [
   { archivo: "musica/workshop-stomp.mp3", nombre: "Workshop Stomp" },
 ];
 const PARTICULAS = ["img/nota-roja.webp", "img/nota-naranja.webp", "img/nota-azul.webp", "img/destello.webp"];
+const raizBazar = new URL("../", document.currentScript.src);
 const radio = document.getElementById("radio");
 const perilla = document.querySelector(".boton--radio");
 const texto = perilla.querySelector(".boton--radio__texto");
@@ -13,13 +14,13 @@ const quieto = matchMedia("(prefers-reduced-motion: reduce)");
 let actual = 0;
 let chispero = null;
 radio.volume = 0.4;
-radio.src = TEMAS[actual].archivo;
+radio.src = new URL(TEMAS[actual].archivo, raizBazar);
 
 // Una nota o un destello que sale de la radio, sube torcido y se desvanece.
 function soltarParticula() {
   const p = document.createElement("img");
   p.className = "particula";
-  p.src = PARTICULAS[Math.floor(Math.random() * PARTICULAS.length)];
+  p.src = new URL(PARTICULAS[Math.floor(Math.random() * PARTICULAS.length)], raizBazar);
   p.alt = "";
   p.style.setProperty("--dx", `${Math.round(Math.random() * 60 - 30)}px`);
   p.style.setProperty("--giro", `${Math.round(Math.random() * 60 - 30)}deg`);
@@ -45,7 +46,7 @@ document.addEventListener("idioma", () => mostrarRadio(!radio.paused));
 
 function poner(i) {
   actual = i;
-  radio.src = TEMAS[actual].archivo;
+  radio.src = new URL(TEMAS[actual].archivo, raizBazar);
   radio.play().catch(() => mostrarRadio(false));
 }
 

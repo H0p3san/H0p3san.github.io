@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CARAS | El Hope-san</title>
+  <meta name="description" content="Dibujá una cara y dale vida.">
+  <link rel="icon" href="../../img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Rubik:wght@400;600;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/estilos.css">
+  <link rel="canonical" href="https://h0p3san.github.io/mods/caras/">
+  <meta property="og:title" content="CARAS | El Hope-san">
+  <meta property="og:description" content="Dibujá una cara y dale vida.">
+  <meta property="og:image" content="https://h0p3san.github.io/img/caras-cabezas.webp">
+</head>
+<body class="pagina-mod">
+  <!-- La cinta de arriba: el pregón del bazar. -->
+  <div class="pregon" aria-label="Se abrió el bazar">
+    <div class="pregon__cinta">
+      <span data-i18n="t0">✦ Se abrió el bazar</span><span data-i18n="t1">Pasá sin compromiso</span><span data-i18n="t2">Salí con un mod</span>
+      <span data-i18n="t0">✦ Se abrió el bazar</span><span data-i18n="t1">Pasá sin compromiso</span><span data-i18n="t2">Salí con un mod</span>
+    </div>
+  </div>
+
+  <header class="cabecera">
+    <a class="cabecera__logo" href="../../"><img src="../../img/logo-hope-san.webp" alt="El Hope-san"></a>
+    <nav class="cabecera__menu" aria-label="Secciones">
+      <a class="boton boton--negro" href="../../#mods">Mods</a>
+      <a class="boton boton--crema" href="../../#votar" data-i18n="t3">Votá</a>
+      <a class="boton boton--discord" href="https://discord.gg/U3gHMNCzrk">Discord</a>
+      <button class="boton boton--radio" type="button" aria-pressed="false">
+        <img class="boton--radio__aparato" src="../../img/radio.webp" alt="">
+        <span class="boton--radio__texto">Radio del bazar</span>
+      </button>
+      <button class="boton boton--idioma" type="button" lang="en">EN</button>
+    </nav>
+    <audio id="radio" preload="none"></audio>
+    <p class="nota nota--atendido" data-i18n="t5">Atendido por su propio oso* 👑</p>
+  </header>
+
+
+  <main class="seccion ficha" id="inicio">
+    <nav class="ficha__migas" aria-label="Bazar">
+      <a href="../../#mods" data-i18n="volver">Volver al bazar</a> <span aria-hidden="true">/</span> <span>CARAS</span>
+    </nav>
+    <div class="toldo toldo--lila" aria-hidden="true"></div>
+    <article class="vitrina ficha__principal" aria-labelledby="titulo-ficha">
+      <div class="ficha__texto">
+        <p class="etiqueta etiqueta--deposito" data-i18n="estado">Beta en el taller</p>
+        <h1 id="titulo-ficha" class="vitrina__titulo">CARAS</h1>
+        <p class="vitrina__bajada" data-i18n="gancho">Dibujá una cara y dale vida.</p>
+        <p class="ficha__intro" data-i18n="intro">Dibujá ojos y bocas en Minecraft, guardá expresiones y activalas desde una rueda de emotes. Podés usar tu cabeza animada en el personaje o colocarla en el mundo.</p>
+        <div class="ficha__acciones"><a class="boton boton--discord" href="https://discord.gg/U3gHMNCzrk" data-i18n="novedades">Seguir en Discord</a></div>
+        <p class="ficha__version">Minecraft Java 1.21.1 · Fabric · 1.0.0-beta.20</p>
+      </div>
+      <figure class="ficha__foto">
+        <img src="../../img/caras-cabezas.webp" alt="">
+        <figcaption data-i18n="foto">Captura del mod</figcaption>
+      </figure>
+    </article>
+    <section class="ficha__funciones" aria-labelledby="contenido">
+      <h2 id="contenido" class="cartel" data-i18n="contenido">Qué trae</h2>
+      <div class="ficha__funciones-grilla"><article><h3 data-i18n="caracteristica-0">Editá en el juego</h3><p data-i18n="detalle-0">Abrí el editor con F8 y dibujá por capas, con ojos, boca, fondo y figuras.</p></article><article><h3 data-i18n="caracteristica-1">Animá tus expresiones</h3><p data-i18n="detalle-1">Ajustá movimientos en la línea de tiempo o partí de una expresión y guardala en la rueda.</p></article><article><h3 data-i18n="caracteristica-2">Elegí dónde se ve</h3><p data-i18n="detalle-2">Probá cabezas de monitor, hologramas o carteles. Importá PNG o GIF, o hacé que la boca reaccione al volumen con Simple Voice Chat.</p></article></div>
+    </section>
+    <section class="ficha__galeria" aria-labelledby="muestras"><h2 id="muestras" data-i18n="muestras">Muestras del taller</h2><div><figure><img src="../../img/caras-editor.webp" alt="" loading="lazy"><figcaption data-i18n="muestra-0">Editor de ojos y boca dentro del juego</figcaption></figure><figure><img src="../../img/mod-faces.webp" alt="" loading="lazy"><figcaption data-i18n="muestra-1">Ilustración de CARAS</figcaption></figure></div></section>
+    <section class="ficha__mostrador" aria-labelledby="mostrador">
+      <h2 id="mostrador" data-i18n="mostrador">En el mostrador</h2>
+      <div class="ficha__mostrador-grilla">
+        <div><h3 data-i18n="compatibilidad">Requisitos</h3><p data-i18n="req">Fabric Loader 0.18.4 o superior, Fabric API y Java 21. Usá la misma versión de CARAS en el cliente y el servidor.</p></div>
+        <div><h3 data-i18n="seguimiento">Cómo empezar</h3><p data-i18n="proximo">La beta sigue en el taller. Sumate al Discord del bazar para enterarte cuando salga.</p></div>
+      </div>
+    </section>
+    <nav class="ficha__otros" aria-labelledby="otros">
+      <h2 id="otros" data-i18n="otros">Otros puestos del bazar</h2>
+      <div><a class="boton boton--crema" href="../modamod/">ModaMod</a> <a class="boton boton--crema" href="../festiva/">Festiva</a> <a class="boton boton--crema" href="../gachahope/">GachaHope</a> <a class="boton boton--crema" href="../mobon/">MOBON</a> <a class="boton boton--crema" href="../event-king/">Event King</a></div>
+    </nav>
+  </main>
+  <div class="franja" aria-hidden="true"></div>
+  <footer class="pie">
+    <div class="pie__remate">
+      <img class="pie__oso" src="../../img/oso-icono.webp" alt="">
+      <p data-i18n="t87">No sé qué estoy haciendo, pero mirá qué <span class="subrayado">lindo</span>.</p>
+      <a class="enlace-discord enlace-discord--claro" href="https://discord.gg/U3gHMNCzrk" data-i18n="t88">Sumate al quilombo →</a>
+    </div>
+    <nav class="pie__enlaces" aria-label="Enlaces">
+      <a href="https://github.com/H0p3san">GitHub</a>
+      <a href="https://discord.gg/U3gHMNCzrk">Discord</a>
+      <a href="https://cafecito.app/elhopesan">Cafecito</a>
+      <a href="https://www.paypal.com/donate/?hosted_button_id=AJQNCU4YH4DFJ">PayPal</a>
+    </nav>
+    <p class="pie__creditos" data-i18n="t89">Diseñado por un humano, hecho con IA y atendido por su propio oso. Música de la radio: hecha con Suno. © 2026 H0p3san · ModaMod es MIT.</p>
+  </footer>
+
+  <script id="traducciones-pagina" type="application/json">{"novedades": "Follow on Discord", "caracteristica-0": "Edit in game", "detalle-0": "Open the editor with F8 and draw in layers with eyes, mouth, background, and figures.", "caracteristica-1": "Animate your expressions", "detalle-1": "Adjust motion on the timeline or start with a preset and save it to the emote wheel.", "caracteristica-2": "Choose where it appears", "detalle-2": "Try monitor heads, holograms, or signs. Import PNGs or GIFs, or make the mouth react to volume with Simple Voice Chat.", "muestras": "From the workshop", "muestra-0": "In-game eye and mouth editor", "muestra-1": "CARAS illustration", "volver": "Back to the bazaar", "estado": "Beta in the workshop", "gancho": "Draw a face and bring it to life.", "intro": "Draw eyes and mouths in Minecraft, save expressions, and play them from an emote wheel. Wear an animated head on your character or place it in the world.", "foto": "In-game screenshot", "contenido": "What’s inside", "mostrador": "At the counter", "compatibilidad": "Requirements", "req": "Fabric Loader 0.18.4 or later, Fabric API, and Java 21. Use the same CARAS version on client and server.", "seguimiento": "Getting started", "proximo": "The beta is still in the workshop. Join the bazaar Discord to hear when it goes public.", "otros": "Other stalls in the bazaar", "@title": "CARAS | El Hope-san"}</script>
+  <script src="../../js/idioma.js" defer></script>
+  <script src="../../js/radio.js" defer></script>
+</body>
+</html>
