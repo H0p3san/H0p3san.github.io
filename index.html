@@ -10,7 +10,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Rubik:wght@400;600;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
-  <link rel="stylesheet" href="css/mostrador.css">
 </head>
 <body>
   <!-- La cinta de arriba: el pregón del bazar. -->
@@ -24,7 +23,7 @@
   <header class="cabecera">
     <a class="cabecera__logo" href="#inicio"><img src="img/logo-hope-san.webp" alt="El Hope-san"></a>
     <nav class="cabecera__menu" aria-label="Secciones">
-      <a class="boton boton--negro" href="#mods" data-mostrador data-i18n="mostrador-menu">Mostrador</a>
+      <a class="boton boton--negro" href="#mods">Mods</a>
       <a class="boton boton--crema" href="#votar" data-i18n="t3">Votá</a>
       <a class="boton boton--discord" href="https://discord.gg/U3gHMNCzrk">Discord</a>
       <button class="boton boton--radio" type="button" aria-pressed="false">
@@ -42,7 +41,7 @@
       <div class="portada__texto">
         <h1 class="titular" data-i18n="t6">Entraste por un mod.<br>Te quedaste por el <span class="subrayado">lore</span>.</h1>
         <div class="portada__acciones">
-          <a class="boton boton--grande" href="#mods" data-mostrador data-i18n="abrir-mostrador">Pasá al mostrador</a>
+          <a class="boton boton--grande" href="#mods" data-i18n="t7">Ver el inventario →</a>
           <a class="enlace-discord" href="https://discord.gg/U3gHMNCzrk" data-i18n="t8">Preguntar algo en Discord</a>
         </div>
         <p class="nota nota--maquina" data-i18n="t9">Funciona en mi máquina ☺</p>
@@ -50,57 +49,11 @@
       <figure class="portada__oso">
         <div class="sello sello--rojo" aria-hidden="true"><span data-i18n="t10">No vendemos humo*</span></div>
         <p class="nota nota--aclaracion" data-i18n="t11">*a veces partículas</p>
-        <button class="oso-anfitrion" type="button">
-          <img src="img/oso-vendedor.webp" alt="">
-          <span class="visualmente-oculto" data-i18n="saludar-oso">Saludar al osito</span>
-        </button>
-        <figcaption class="oso-saludo nota" aria-live="polite" hidden></figcaption>
+        <img src="img/oso-vendedor.webp" alt="El Hope-san, un oso con corona, atendiendo su puesto de mods">
       </figure>
     </section>
 
     <div class="franja" aria-hidden="true"></div>
-
-    <section class="seccion mostrador" id="mostrador" aria-labelledby="titulo-mostrador">
-      <h2 class="cartel" id="titulo-mostrador" data-i18n="mostrador-titulo">El mostrador</h2>
-      <div class="toldo" aria-hidden="true"></div>
-      <div class="puesto">
-        <div class="puesto__estantes">
-          <p class="puesto__indicacion" data-i18n="elegir-articulo">Elegí un artículo del estante</p>
-          <div class="estante">
-            <button class="articulo" data-articulo="modamod" data-ficha="mods/modamod/" type="button" aria-pressed="true"><img src="img/modamod-outfits.webp" alt="" loading="lazy"><strong>ModaMod</strong><span data-i18n="precio-moda">Gratis</span></button>
-            <button class="articulo" data-articulo="caras" data-ficha="mods/caras/" type="button" aria-pressed="false"><img src="img/mod-faces.webp" alt="" loading="lazy"><strong>CARAS</strong><span>Beta</span></button>
-            <button class="articulo" data-articulo="festiva" data-ficha="mods/festiva/" type="button" aria-pressed="false"><img src="img/festiva-regalos.webp" alt="" loading="lazy"><strong>Festiva</strong><span>Alpha</span></button>
-            <button class="articulo" data-articulo="gachahope" data-ficha="mods/gachahope/" type="button" aria-pressed="false"><img src="img/gachahope-maquinas.webp" alt="" loading="lazy"><strong>GachaHope</strong><span data-i18n="articulo-taller">En taller</span></button>
-            <button class="articulo" data-articulo="mobon" data-ficha="mods/mobon/" type="button" aria-pressed="false"><img src="img/mod-mobon.webp" alt="" loading="lazy"><strong>MOBON</strong><span data-i18n="articulo-taller">En taller</span></button>
-            <button class="articulo" data-articulo="event-king" data-ficha="mods/event-king/" type="button" aria-pressed="false"><img src="img/mod-event-king.webp" alt="" loading="lazy"><strong>Event King</strong><span data-i18n="articulo-taller">En taller</span></button>
-          </div>
-        </div>
-        <div class="puesto__pruebas">
-          <div class="oso-del-mostrador">
-            <img src="img/oso-icono.webp" alt="">
-            <p class="nota" aria-live="polite">¿Qué querés probar?</p>
-          </div>
-          <div class="muestra" data-paso="0">
-            <h3 class="muestra__titulo">ModaMod</h3>
-            <p class="muestra__pista">Cambiá el color de una remera de muestra.</p>
-            <div class="muestra__visor" aria-hidden="true">
-              <div class="escena escena--ropa" data-muestra="modamod"><span class="remera-muestra"></span></div>
-              <div class="escena escena--caras" data-muestra="caras" hidden><span class="cara-muestra"><i></i><i></i><b></b></span></div>
-              <div class="escena escena--festiva" data-muestra="festiva" hidden><span class="regalo-muestra"><i></i><b>★</b></span></div>
-              <div class="escena escena--gacha" data-muestra="gachahope" hidden><span class="gacha-muestra"><i></i><b></b></span><span class="capsula-muestra"></span></div>
-              <div class="escena escena--mobon" data-muestra="mobon" hidden><span class="arana-muestra">🕷</span></div>
-              <div class="escena escena--arena" data-muestra="event-king" hidden><span class="arena-reloj">—</span></div>
-            </div>
-            <p class="muestra__respuesta" role="status"></p>
-            <div class="muestra__controles">
-              <button class="boton boton--votar muestra__accion" type="button">Cambiar tinte</button>
-              <a class="muestra__ficha" href="mods/modamod/" data-i18n="articulo-ficha">Abrir ficha del mod</a>
-            </div>
-            <p class="muestra__aviso" data-i18n="muestra-aviso">Muestras interactivas del bazar</p>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <section class="seccion seccion--vidriera" id="mods">
       <h2 class="cartel" data-i18n="t12">Recién salido del horno ♨</h2>
@@ -314,10 +267,9 @@
     </nav>
     <p class="pie__creditos" data-i18n="t89">Diseñado por un humano, hecho con IA y atendido por su propio oso. Música de la radio: hecha con Suno. © 2026 H0p3san · ModaMod es MIT.</p>
   </footer>
-  <script id="traducciones-pagina" type="application/json">{"stock-caras": "Beta in the workshop", "hook-caras": "Draw a face and bring it to life.", "ficha-caras": "Open mod page", "stock-festiva": "Alpha testing", "hook-festiva": "Leave a gift for someone in your world.", "ficha-festiva": "Open mod page", "stock-gachahope": "In development", "hook-gachahope": "Turn the knob and see what prize comes out.", "ficha-gachahope": "Open mod page", "stock-mobon": "In development", "hook-mobon": "Become a mob and use its ability.", "ficha-mobon": "Open mod page", "stock-event-king": "In development", "hook-event-king": "Take your server from sign-up to minigame.", "ficha-event-king": "Open mod page", "moda-ficha": "Open ModaMod page", "deposito": "In the stockroom", "deposito-bajada": "This is where we keep the mods still in the workshop. Open a page to see what’s inside, or vote for the one you want to try.", "ideas": "Workshop sketches", "ideas-bajada": "Ideas for future mods. Vote for the one you’d like to see in the game.", "@title": "El Hope-san | Minecraft Mod Bazaar", "abrir-mostrador": "Step up to the counter", "saludar-oso": "Say hello to the bear", "mostrador-titulo": "The counter", "elegir-articulo": "Pick an item from the shelf", "precio-moda": "Free", "articulo-taller": "In the workshop", "articulo-ficha": "Open mod page", "muestra-aviso": "Interactive bazaar samples"}</script>
+  <script id="traducciones-pagina" type="application/json">{"stock-caras": "Beta in the workshop", "hook-caras": "Draw a face and bring it to life.", "ficha-caras": "Open mod page", "stock-festiva": "Alpha testing", "hook-festiva": "Leave a gift for someone in your world.", "ficha-festiva": "Open mod page", "stock-gachahope": "In development", "hook-gachahope": "Turn the knob and see what prize comes out.", "ficha-gachahope": "Open mod page", "stock-mobon": "In development", "hook-mobon": "Become a mob and use its ability.", "ficha-mobon": "Open mod page", "stock-event-king": "In development", "hook-event-king": "Take your server from sign-up to minigame.", "ficha-event-king": "Open mod page", "moda-ficha": "Open ModaMod page", "deposito": "In the stockroom", "deposito-bajada": "This is where we keep the mods still in the workshop. Open a page to see what’s inside, or vote for the one you want to try.", "ideas": "Workshop sketches", "ideas-bajada": "Ideas for future mods. Vote for the one you’d like to see in the game.", "@title": "El Hope-san | Minecraft Mod Bazaar"}</script>
   <script src="js/idioma.js" defer></script>
   <script src="js/votos.js" defer></script>
   <script src="js/radio.js" defer></script>
-  <script src="js/mostrador.js" defer></script>
 </body>
 </html>

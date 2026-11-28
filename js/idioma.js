@@ -2,7 +2,6 @@
 // inglés de cada elemento con data-i18n. El botón ES · EN de la cabecera cambia y lo recuerda; la primera vez se elige
 // según el idioma del navegador (español si empieza con "es", inglés si no).
 const INGLES = {
-  "mostrador-menu": "Counter",
   "d0": "💸 Donate",
   "p0": "📦 Get it",
   "p1": "Modrinth · under review",
